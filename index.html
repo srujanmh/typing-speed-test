@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>type<span>fast</span></h1>
+      <div class="durations" role="group" aria-label="Test length">
+        <button data-time="15">15s</button>
+        <button data-time="30" class="active">30s</button>
+        <button data-time="60">60s</button>
+      </div>
+    </header>
+
+    <section class="live">
+      <div><span id="timer">30</span><label>seconds</label></div>
+      <div><span id="live-wpm">0</span><label>wpm</label></div>
+      <div><span id="live-acc">100</span><label>% accuracy</label></div>
+    </section>
+
+    <section class="board" id="board" tabindex="0" aria-label="Typing area. Start typing to begin.">
+      <div class="viewport"><div class="words" id="words"></div></div>
+      <p class="hint" id="hint">Start typing to begin · <kbd>Tab</kbd> to restart</p>
+    </section>
+
+    <section class="result hidden" id="result">
+      <h2>Result</h2>
+      <div class="result-grid">
+        <div><span id="r-wpm">0</span><label>wpm</label></div>
+        <div><span id="r-acc">0</span><label>accuracy %</label></div>
+        <div><span id="r-chars">0/0</span><label>correct / wrong chars</label></div>
+        <div><span id="r-best">0</span><label>best wpm (this length)</label></div>
+      </div>
+      <button id="again" class="primary">Try again</button>
+    </section>
+  </main>
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
